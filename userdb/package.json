@@ -10,7 +10,7 @@
   "dependencies": {
     "ejs": "^3.0.1",
     "express": "^4.17.1",
-    "mongoose": "^5.9.3",
+    "mongoose": "^9.13.4",
     "socket.io": "^2.3.0"
   },
   "devDependencies": {},
